@@ -27,7 +27,7 @@ This analysis looks at the main causes by JASC code of Unscheduled Landing and A
   - Used Right Join to create a Distinct Manufacturer Table based on the Aircraft Make and Part Make in the SDR2021to2025 Table and amended any Null values to 'No SDR Name Given'
 - Power BI:
   - Imported SDR2021To2025, DistinctManufacturerLookUp, JASC_LookUp, NatureofCondictionLookUp, PrecautionCodeLookUp, ReceivingRegionCodeLookUp, and SubmitterTypeLookUp tables to create the following Model:
-  - 
+  - ![Aviation_SDR_Analysis](SDR%20Analysis%20Model.png)
   - Created reports to display Total Number of SDRs per year, Breakdown of Precautionary Procedures per year, Per year pages for Aborted Takeoff breakdown per JASC Code and associated Trends page, Per year pages for Unscheduled Takeoffs breakdown per JASC Code and associated trends page.
 
 ## Skills
