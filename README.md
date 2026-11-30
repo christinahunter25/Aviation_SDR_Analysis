@@ -9,8 +9,8 @@ This analysis looks at the main causes by JASC code of Unscheduled Landing and A
 
 ## Methodology
 - Gather Data
--- SDR data was downloaded from FAA's Download Service Difficulty Reports (SDR) by Year website: https://www.faa.gov/av-info/download_SDR
---
+  - SDR data was downloaded from FAA's Download Service Difficulty Reports (SDR) by Year website: https://www.faa.gov/av-info/download_SDR
+  - Next
 - Excel: Removed apostraphies 
 - SQL: Appended 2021 through 2025 SDR tables, Added column for Operator Name to decipher Operator Code, created Look Up Tables for Operators and for Manufacturers
 - Power BI: Created reports to display Total Number of SDRs per year, Breakdown of Precautionary Procedures per year, Per year pages for Aborted Takeoff breakdown per JASC Code and associated Trends page, Per year pages for Unscheduled Takeoffs breakdown per JASC Code and associated trends page.
