@@ -35,13 +35,9 @@ This analysis looks at the main causes by JASC code of Unscheduled Landing and A
 - Power BI: Visualization, Conditional Formatting, DAX
 
 ## Results & Recommendations
-Based on the results of the queries, seen below, the top 5 states EV charging infrastructure should be focused on is California, District of Columbia, Hawaii, Washington, and Oregon as they have the highest range of EV and PHEV adoption from 2.43% to 4.52%.
-
-![Column Chart: % EV and PHEV Adoption over 1%](Percent%20EV%20and%20PHEV%20Adoption%20over%201%25.png)
-![Table: EV and PHEV Adoption](Table%20EV%20and%20PHEV%20Adoption%20by%20State.png)
+Based on the results 
 
 ## Next Steps
-One limitation is that this recommendation is based on one year's worth of data. A better approach would be to gather multiple years' worth of data to see the trends over time for each state. This will give a better indication of adoption growth trends across all states and not just only those states with greater amount of vehicles at the current time. 
 
 ## Original Problem Set
 6. Aircraft Maintenance Reliability Analysis
