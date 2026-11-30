@@ -17,9 +17,18 @@ This analysis looks at the main causes by JASC code of Unscheduled Landing and A
     - https://www.faa.gov/av-info/air-operator-far-search
   - Part 145 Codes and Associated Names for U.S. Service Stations table was downloaded from:
     - https://www.faa.gov/av-info/facility-dashboard
-- Excel: Removed apostraphies 
-- SQL: Appended 2021 through 2025 SDR tables, Added column for Operator Name to decipher Operator Code, created Look Up Tables for Operators and for Manufacturers
-- Power BI: Created reports to display Total Number of SDRs per year, Breakdown of Precautionary Procedures per year, Per year pages for Aborted Takeoff breakdown per JASC Code and associated Trends page, Per year pages for Unscheduled Takeoffs breakdown per JASC Code and associated trends page.
+- Excel:
+  - Added together all the Part tables to create one Manufacturer Look Up table
+  - Removed apostraphies 
+- SQL:
+  - Appended 2021 through 2025 SDR tables, keeping only 28 desired columns of 76 total columns
+  - Amended any Null Operator Designator values to 'Unknown'
+  - Added column for Operator Name to decipher Operator Code
+  - Used Right Join to create a Distinct Manufacturer Table based on the Aircraft Make and Part Make in the SDR2021to2025 Table and amended any Null values to 'No SDR Name Given'
+- Power BI:
+  - Imported SDR2021To2025, DistinctManufacturerLookUp, JASC_LookUp, NatureofCondictionLookUp, PrecautionCodeLookUp, ReceivingRegionCodeLookUp, and SubmitterTypeLookUp tables to create the following Model:
+  - 
+  - Created reports to display Total Number of SDRs per year, Breakdown of Precautionary Procedures per year, Per year pages for Aborted Takeoff breakdown per JASC Code and associated Trends page, Per year pages for Unscheduled Takeoffs breakdown per JASC Code and associated trends page.
 
 ## Skills
 - SQL: Add Columns, Aggregate Values
