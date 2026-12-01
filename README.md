@@ -43,26 +43,25 @@ There are increased costs to flights that do not follow the planned schedule, in
 - Power BI: Modeling, Visualization, DAX, Filter on multiple connected visuals
 
 ## Results & Recommendations
-   This analysis focuses on SDRs submitted between 2021 and 2025. As seen below, the number of SDR's submitted is in the 60,000 range and has increased since 2023. However, it is unknown if this is due to an increase in issues or better SDR reporting performance.
+   This analysis focuses on SDRs submitted between 2021 and 2025. As seen below, the number of SDR's submitted is in the 60,000 range and has increased since 2023. However, it is unknown if this is due to an increase in component issues or better SDR reporting performance.
    
    <p align="center">
     <img src="Images/SDR%20Total%20Count%202021%20to%202025.png" width="75%".>
     </p>
 
-   Of the categories seen below, unscheduled landings far exceed the other precautionary codes submitted in SDRs and thus is the first focus.
+   The first focus for analysis was unscheduled landings as this category far exceed the other precautionary action codes submitted in SDRs   .
    
    <p align="center">
     <img src="Images/SDR%20Number%20of%20Precautionary%20Procedure%202021%20to%202025.png" width="75%".>
     </p>
 
-The next SDR precautionary code focused on is aborted takeoffs, as this is typically the next highest precautionary code SDR submitted. Aborted takeoffs also warrant focus as takeoffs have a higher risk regarding the whole the flight evolution due to the limited recovery time/altitude of being so close to the ground. 
-One limitation to be aware of for these SDR's is that if there were multiple parts or systems that contributed to the same aborted takeoff or unscheduled landing, there may be multiple SDRs submitted for the same event. 
+   An important limitation of this analysis is the potential for multiple SDR submissions associated with a single event. If multiple components or systems contributed to the same aborted takeoff or unscheduled landing, separate SDRs may have been submitted for each affected component or system. Consequently, the total number of SDRs does not necessarily represent the number of unique events.
 
-Unscheduled Landing SDRs, had the following JASC Codes in the top three positions each year: 
-- 7200 (Components for Fuel-Air mixture/components to transmit power to propeller shaft/bird strikes)
-- 2120 (Induct and distribute air systems)
-- 2910 (Main System for Hydraulic Fluids)
-- 2100 (Miscellanious Parts not associated with air conditioning or pressurization codes/Parts furnishing means of treating air in fuselage)
+   Unscheduled Landing SDRs had the following JASC Codes in the top three positions each year: 
+- 7200 (Components for fuel-air mixture/components to transmit power to propeller shaft/bird strikes) [Multiple Years]
+- 2120 (Induct and distribute air systems) [Multiple Years]
+- 2910 (Main system for hydraulic fluids) [Multiple Years]
+- 2100 (Miscellanious parts not associated with air conditioning or pressurization codes/Parts furnishing means of treating air in fuselage)
 - 3610 (Parts delivering large volumns of compressed air to conditioning and pressurization systems, not regulator or shutoff valves)
 
 <p align="center">
@@ -74,11 +73,37 @@ Unscheduled Landing SDRs, had the following JASC Codes in the top three position
     <img src="Images/2024%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="40%".>
     </p>
 <p align="center">
-    <img src="Images/2025%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="300".>
+    <img src="Images/2025%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="400".>
     </p>
 
-Of these 5 JASC Codes over the past 5 years, 7200, 2120, and 2910 have an increasing trend. JASC Code 2100 was around 10 SDRs submitted for 2021, 2024, and 2025 but spiked in 2022 and 2023 to the mid 60s. The cause of this spike could warrant further investigation. JASC code 3610 has a slight decreasing trend for the last 5 years. 
+   Overall, the number of SDRs associated with unscheduled landings exhibits an upward trend. Of the five most frequently reported JASC codes, three (7200, 2120, and 2910) demonstrate increasing trends in report volume. JASC Code 2100 remained relatively consistent at approximately 10 SDRs in 2021, 2024, and 2025, but experienced a significant spike in 2022 and 2023, reaching approximately 65 reports annually. The underlying factors contributing to this spike may warrant further investigation. In contrast, JASC Code 3610 exhibits a slight downward trend over the five-year analysis period.
 
+ <p align="center">
+    <img src="Images/Unscheduled%20Landings%20SDR%20Trends%202021-2025.png" width="75%".>
+    </p>
+
+   The next precautionary action code selected for analysis is aborted takeoffs, as this category consistently ranks among the most frequently reported precautionary actions in SDR submittions. Aborted takeoffs warrant particular attention due to the elevated operational risks associated with the takeoff phase of flight, during which limited time and altitude may constrain recovery options in the event of a system or component malfunction.
+
+Aborted Takeoff SDRs had the following JASC Codes in the top three positions each year:
+- 5270 (System to indicated if exterior doors are closed and latched) [Multiple Years]
+- 7200 (Components for guel-air mixture/components to transmit power to propeller shaft/bird strikes) [Multiple Years]
+- 3240 (Brake system miscellaneous parts, not brake assembly/master cylinder/power valve/anti-skid system) [Multiple Years]
+- 2421 (Engine driven components that generated Alternate Current (AC))
+- 2700 (Components allowing manual control of flight attitude characteristics)
+- 6700 (General report of rotorcraft control systems)
+- 7830 (Componenets at turbo-jet engine exhaust tailpipes to direct engine thrust forward for deceleration)
+
+<p align="center">
+    <img src="Images/2021%20Aborted%20Takeoff%20SDRs%20Filtered.png" width="40%".>
+    <img src="Images/2022%20Aborted%20Takeoff%20SDRs%20Filtered.png" width="40%".>
+    </p>
+<p align="center">
+    <img src="Images/2023%20Aborted%20Takeoff%20SDRs%20Filtered.png" width="40%".>
+    <img src="Images/2024%20Aborted%20Takeoff%20SDRs%20Filtered.png" width="40%".>
+    </p>
+<p align="center">
+    <img src="Images/2025%20Aborted%20Takeoff%20SDRs%20Filtered.png" width="400".>
+    </p>
 ## Next Steps
 
 ## Original Problem Set
