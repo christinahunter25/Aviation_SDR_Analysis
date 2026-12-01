@@ -66,15 +66,15 @@ Unscheduled Landing SDRs, had the following JASC Codes in the top three position
 - 3610 (Parts delivering large volumns of compressed air to conditioning and pressurization systems, not regulator or shutoff valves)
 
 <p align="center">
-    <img src="Images/2021%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="50%".>
-    <img src="Images/2022%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="50%".>
+    <img src="Images/2021%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="40%".>
+    <img src="Images/2022%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="40%".>
     </p>
 <p align="center">
-    <img src="Images/2023%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="50%".>
-    <img src="Images/2024%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="50%".>
+    <img src="Images/2023%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="40%".>
+    <img src="Images/2024%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="40%".>
     </p>
 <p align="center">
-    <img src="Images/2025%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="500".>
+    <img src="Images/2025%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="300".>
     </p>
 
 Of these 5 JASC Codes over the past 5 years, 7200, 2120, and 2910 have an increasing trend. JASC Code 2100 was around 10 SDRs submitted for 2021, 2024, and 2025 but spiked in 2022 and 2023 to the mid 60s. The cause of this spike could warrant further investigation. JASC code 3610 has a slight decreasing trend for the last 5 years. 
