@@ -28,10 +28,11 @@ This analysis looks at the main causes by JASC code of Unscheduled Landing and A
 - Power BI:
   - Imported SDR2021To2025, DistinctManufacturerLookUp, JASC_LookUp, NatureofCondictionLookUp, PrecautionCodeLookUp, ReceivingRegionCodeLookUp, and SubmitterTypeLookUp tables to create the following Model:
   - ![Aviation_SDR_Analysis](Images/SDR%20Analysis%20Model.png)
-  - Created reports:
-    -  to display Total Number of SDRs per year
-      ![Aviation_SDR_Analysis](Images/SDR%20Total%20Count%202021%20to%202025.png)
-        Breakdown of Precautionary Procedures per year, Per year pages for Aborted Takeoff breakdown per JASC Code and associated Trends page, Per year pages for Unscheduled Takeoffs breakdown per JASC Code and associated trends page.
+  - Created reports focused on:
+    -  Total Number of SDRs per year
+    -  Breakdown of Precautionary Procedures per year
+    -  Per year pages for Aborted Takeoff SDRs breakdown per JASC Code and associated Trends page
+    -  Per year pages for Unscheduled Takeoff SDRs breakdown per JASC Code and associated trends page.
 
 ## Skills
 - SQL: Add Columns, Aggregate Values
@@ -39,6 +40,7 @@ This analysis looks at the main causes by JASC code of Unscheduled Landing and A
 
 ## Results & Recommendations
 Based on the results 
+![Aviation_SDR_Analysis](Images/SDR%20Total%20Count%202021%20to%202025.png)
 
 ## Next Steps
 
