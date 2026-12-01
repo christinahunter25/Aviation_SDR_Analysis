@@ -66,12 +66,12 @@ Unscheduled Landing SDRs, had the following JASC Codes in the top three position
 - 3610 (Parts delivering large volumns of compressed air to conditioning and pressurization systems, not regulator or shutoff valves)
 
 <p align="center">
-    <img src="Images/2021%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="500".>
-    <img src="Images/2022%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="500".>
+    <img src="Images/2021%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="50%".>
+    <img src="Images/2022%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="50%".>
     </p>
 <p align="center">
-    <img src="Images/2023%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="500".>
-    <img src="Images/2024%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="500".>
+    <img src="Images/2023%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="50%".>
+    <img src="Images/2024%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="50%".>
     </p>
 <p align="center">
     <img src="Images/2025%20Unscheduled%20Landings%20SDRs%20Filtered.png" width="500".>
