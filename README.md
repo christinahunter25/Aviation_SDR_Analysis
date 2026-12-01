@@ -105,7 +105,7 @@ Aborted Takeoff SDRs had the following JASC Codes in the top three positions eac
     <img src="Images/2025%20Aborted%20Takeoff%20SDRs%20Filtered.png" width="400".>
     </p>
 
-Overall, the number of SDRs associated with Aborted Takoffs exhibits an very slight upward trend. Of the five most frequently reported JASC codes, three (7200, 2120, and 2910) demonstrate increasing trends in report volume. JASC Code 2100 remained relatively consistent at approximately 10 SDRs in 2021, 2024, and 2025, but experienced a significant spike in 2022 and 2023, reaching approximately 65 reports annually. The underlying factors contributing to this spike may warrant further investigation. In contrast, JASC Code 3610 exhibits a slight downward trend over the five-year analysis period.
+Overall, the number of SDRs associated with Aborted Takoffs exhibits an very slight upward trend. (UPDATE REST OF PARAGRAPH) Of the five most frequently reported JASC codes, three (7200, 2120, and 2910) demonstrate increasing trends in report volume. JASC Code 2100 remained relatively consistent at approximately 10 SDRs in 2021, 2024, and 2025, but experienced a significant spike in 2022 and 2023, reaching approximately 65 reports annually. The underlying factors contributing to this spike may warrant further investigation. In contrast, JASC Code 3610 exhibits a slight downward trend over the five-year analysis period.
 
 <p align="center">
     <img src="Images/Aborted%20Takeoff%20SDR%20Trends%202021-2025.png" width="75%".>
