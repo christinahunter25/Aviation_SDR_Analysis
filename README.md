@@ -27,7 +27,9 @@ There are increased costs to flights that do not follow the planned schedule, in
   - Used Right Join to create a Distinct Manufacturer Table based on the Aircraft Make and Part Make in the SDR2021to2025 Table and amended any Null values to 'No SDR Name Given'
 - Power BI:
   - Imported SDR2021To2025, DistinctManufacturerLookUp, JASC_LookUp, NatureofCondictionLookUp, PrecautionCodeLookUp, ReceivingRegionCodeLookUp, and SubmitterTypeLookUp tables to create the following Model:
-    ![Aviation_SDR_Analysis](Images/SDR%20Analysis%20Model.png)
+    <p align="center">
+    <img src="Images/SDR%20Analysis%20Model.png" width="75%".
+    </p>
   - Created report pages focused on:
     -  Total Number of SDRs per year
     -  Breakdown of Precautionary Procedures per year
@@ -42,10 +44,17 @@ There are increased costs to flights that do not follow the planned schedule, in
 
 ## Results & Recommendations
    This analysis focuses on SDRs submitted between 2021 and 2025. As seen below, the number of SDR's submitted is in the 60,000 range and has increased since 2023. However, it is unknown if this is due to an increase in issues or better SDR reporting performance.
-![Aviation_SDR_Analysis](Images/SDR%20Total%20Count%202021%20to%202025.png)
+   
+   <p align="center">
+    <img src="Images/SDR%20Total%20Count%202021%20to%202025.png" width="75%".>
+    </p>
 
    Of the categories seen below, unscheduled landings far exceed the other precautionary codes submitted in SDRs and thus is the first focus.
-![Aviation_SDR_Analysis](Images/SDR%20Number%20of%20Precautionary%20Procedure%202021%20to%202025.png)
+   
+   <p align="center">
+    <img src="Images/SDR%20Number%20of%20Precautionary%20Procedure%202021%20to%202025.png" width="75%".>
+    </p>
+
 The next SDR precautionary code focused on is aborted takeoffs, as this is typically the next highest precautionary code SDR submitted. Aborted takeoffs also warrant focus as takeoffs have a higher risk regarding the whole the flight evolution due to the limited recovery time/altitude of being so close to the ground. 
 One limitation to be aware of for these SDR's is that if there were multiple parts or systems that contributed to the same aborted takeoff or unscheduled landing, there may be multiple SDRs submitted for the same event. 
 
