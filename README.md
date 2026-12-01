@@ -28,19 +28,27 @@ There are increased costs to flights that do not follow the planned schedule, in
 - Power BI:
   - Imported SDR2021To2025, DistinctManufacturerLookUp, JASC_LookUp, NatureofCondictionLookUp, PrecautionCodeLookUp, ReceivingRegionCodeLookUp, and SubmitterTypeLookUp tables to create the following Model:
     ![Aviation_SDR_Analysis](Images/SDR%20Analysis%20Model.png)
-  - Created reports focused on:
+  - Created report pages focused on:
     -  Total Number of SDRs per year
     -  Breakdown of Precautionary Procedures per year
     -  Per year pages for Aborted Takeoff SDRs breakdown per JASC Code and associated Trends page
     -  Per year pages for Unscheduled Takeoff SDRs breakdown per JASC Code and associated trends page.
+  - Created DAX measure to have correct JASC Code description display in the tool tip for the trends pages.
 
 ## Skills
-- SQL: Add Columns, Aggregate Values
-- Power BI: Visualization, Conditional Formatting, DAX
+- Excel: Combined multiple set of data, Ensured correct cell type (as indicated by apostraphies)
+- SQL: Append Tables, Add Columns, Right Join, Data Cleaning (Null values)
+- Power BI: Modeling, Visualization, DAX, Filter on multiple connected visuals
 
 ## Results & Recommendations
-This analysis focuses on SDRs submitted between 2021 and 2025. As seen below, the number of SDR's has increased since 2023. However, it is unknown if this is due to an increase in issues or better SDR reporting performance.
+   This analysis focuses on SDRs submitted between 2021 and 2025. As seen below, the number of SDR's submitted is in the 60,000 range and has increased since 2023. However, it is unknown if this is due to an increase in issues or better SDR reporting performance.
 ![Aviation_SDR_Analysis](Images/SDR%20Total%20Count%202021%20to%202025.png)
+
+   Of the categories seen below, unscheduled landings far exceed the other precautionary codes submitted in SDRs and thus is the first focus.
+![Aviation_SDR_Analysis](Images/SDR%20Number%20of%20Precautionary%20Procedure%202021%20to%202025.png)
+The next SDR precautionary code focused on is aborted takeoffs, as this is typically the next highest precautionary code SDR submitted. Aborted takeoffs also warrant focus as takeoffs have a higher risk regarding the whole the flight evolution due to the limited recovery time/altitude of being so close to the ground. 
+One limitation to be aware of for these SDR's is that if there were multiple parts or systems that contributed to the same aborted takeoff or unscheduled landing, there may be multiple SDRs submitted for the same event. 
+
 
 ## Next Steps
 
