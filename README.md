@@ -5,7 +5,7 @@
  
 
 ## Business Problem
-This analysis looks at the main causes by JASC code of Unscheduled Landing and Aborted Takeoffs. 
+There are increased costs to flights that do not follow the planned schedule, in terms of time and money. Two disruptions to the schedule this analysis focuses on is unscheduled landing, which is typically the highest amount of SDRs submitted compared to other precautionary codes, and aborted takeoffs, which usually result in a return to base to determine the cause in order to avoid a worse incident. Within these two categories, what parts or systems contribute the most to unscheduled landings and aborted takeoffs, in the context of the SDR's JASC Codes? 
 
 ## Methodology
 - Gather Data
