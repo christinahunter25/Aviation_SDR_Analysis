@@ -27,7 +27,7 @@ There are increased costs to flights that do not follow the planned schedule, in
   - Used Right Join to create a Distinct Manufacturer Table based on the Aircraft Make and Part Make in the SDR2021to2025 Table and amended any Null values to 'No SDR Name Given'
 - Power BI:
   - Imported SDR2021To2025, DistinctManufacturerLookUp, JASC_LookUp, NatureofCondictionLookUp, PrecautionCodeLookUp, ReceivingRegionCodeLookUp, and SubmitterTypeLookUp tables to create the following Model:
-  - ![Aviation_SDR_Analysis](Images/SDR%20Analysis%20Model.png)
+    ![Aviation_SDR_Analysis](Images/SDR%20Analysis%20Model.png)
   - Created reports focused on:
     -  Total Number of SDRs per year
     -  Breakdown of Precautionary Procedures per year
@@ -39,7 +39,7 @@ There are increased costs to flights that do not follow the planned schedule, in
 - Power BI: Visualization, Conditional Formatting, DAX
 
 ## Results & Recommendations
-Based on the results 
+This analysis focuses on SDRs submitted between 2021 and 2025. As seen below, the number of SDR's has increased since 2023. However, it is unknown if this is due to an increase in issues or better SDR reporting performance.
 ![Aviation_SDR_Analysis](Images/SDR%20Total%20Count%202021%20to%202025.png)
 
 ## Next Steps
