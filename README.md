@@ -48,6 +48,8 @@ There are increased costs to flights that do not follow the planned schedule, in
    <p align="center">
     <img src="Images/SDR%20Total%20Count%202021%20to%202025.png" width="75%".>
     </p>
+    
+### Unscheduled Landing SDRs
 
    The first focus for analysis was unscheduled landings as this category far exceed the other precautionary action codes submitted in SDRs   .
    
@@ -81,6 +83,15 @@ There are increased costs to flights that do not follow the planned schedule, in
  <p align="center">
     <img src="Images/Unscheduled%20Landings%20SDR%20Trends%202021-2025.png" width="75%".>
     </p>
+
+   JASC Codes 7200, 2120, and 2910 have both multi years in the top three as well as an increasing trend in SDR reporting. Breaking down the parts associated with these three codes for unscheduled landing show the most attention for correction or improvement should be given to the following parts:
+   - d
+
+ <p align="center">
+    <img src="Images/Part%20Names%20Unscheduled%20Landings.png" width="75%".>
+    </p>
+
+### Aborted Takeoff SDRs
 
    The next precautionary action code selected for analysis is aborted takeoffs, as this category consistently ranks among the most frequently reported precautionary actions in SDR submittions. Aborted takeoffs warrant particular attention due to the elevated operational risks associated with the takeoff phase of flight, during which limited time and altitude may constrain recovery options in the event of a system or component malfunction.
 
