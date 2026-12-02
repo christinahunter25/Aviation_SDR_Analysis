@@ -85,7 +85,10 @@ There are increased costs to flights that do not follow the planned schedule, in
     </p>
 
    JASC Codes 7200, 2120, and 2910 have both multi years in the top three as well as an increasing trend in SDR reporting. Breaking down the parts associated with these three codes for unscheduled landing show the most attention for correction or improvement should be given to the following parts:
-   - d
+   - Filter
+   - Duct
+   - Engine
+   - Hydraulic Line
 
  <p align="center">
     <img src="Images/Part%20Names%20Unscheduled%20Landings.png" width="75%".>
@@ -116,10 +119,17 @@ Aborted Takeoff SDRs had the following JASC Codes in the top three positions eac
     <img src="Images/2025%20Aborted%20Takeoff%20SDRs%20Filtered.png" width="400".>
     </p>
 
-Overall, the number of SDRs associated with Aborted Takoffs exhibits an very slight upward trend. (UPDATE REST OF PARAGRAPH) Of the seven most frequently reported JASC codes, three (5270, 7200, and 2910) demonstrate increasing trends in report volume. JASC Codes 3240, 2421, 6700 exhibits a slight upward trend. JASC Code 2700 remained relatively consistent at approximately 4-7 SDRs in 2021, 2024, and 2025, but experienced a spike in 2022 and 2023, reaching 17-18 reports annually.The underlying factors contributing to this spike may warrant further investigation. In contrast, JASC Code 7830 exhibits a slight downward trend over the five-year analysis period.
+Overall, the number of SDRs associated with Aborted Takoffs exhibits an very slight upward trend. Of the seven most frequently reported JASC codes, three (5270, 7200, and 2910) demonstrate increasing trends in report volume. JASC Codes 3240, 2421, 6700 exhibits a slight upward trend. JASC Code 2700 remained relatively consistent at approximately 4-7 SDRs in 2021, 2024, and 2025, but experienced a spike in 2022 and 2023, reaching 17-18 reports annually. The underlying factors contributing to this spike may warrant further investigation. In contrast, JASC Code 7830 exhibits a slight downward trend over the five-year analysis period.
 
 <p align="center">
     <img src="Images/Aborted%20Takeoff%20SDR%20Trends%202021-2025.png" width="75%".>
+    </p>
+
+JASC Codes 5270, 7200, and 3240 have both multi years in the top three as well as an increasing trend in SDR reporting. Breaking down the parts associated with these three codes for unscheduled landing show the most attention for correction or improvement should be given to the following parts:
+   - F
+
+ <p align="center">
+    <img src="Images/Part%20N%20Names%20Aborted%20Takeoffs.png" width="75%".>
     </p>
 
 Of the two categories, the only common JASC Code is 7200. This is possibly due to this category being the catch all if the issue doesn't fit a more precise code and due logging of bird strikes, which cannot be controlled for in the manufacturing process. 
