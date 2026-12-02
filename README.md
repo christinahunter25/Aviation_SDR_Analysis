@@ -126,23 +126,34 @@ Overall, the number of SDRs associated with Aborted Takoffs exhibits an very sli
     </p>
 
 JASC Codes 5270, 7200, and 3240 have both multi years in the top three as well as an increasing trend in SDR reporting. Breaking down the parts associated with these three codes for unscheduled landing show the most attention for correction or improvement should be given to the following parts:
-   - F
+   - Warning Light
+   - Warning Message
+   - Engine
+   - Brake
 
  <p align="center">
-    <img src="Images/Part%20N%20Names%20Aborted%20Takeoffs.png" width="75%".>
+    <img src="Images/Part%20Names%20Aborted%20Takeoffs.png" width="75%".>
     </p>
 
 Of the two categories, the only common JASC Code is 7200. This is possibly due to this category being the catch all if the issue doesn't fit a more precise code and due logging of bird strikes, which cannot be controlled for in the manufacturing process. 
 
 ## Next Steps
+   In order to help reduce the number of unscheduled landings and aborted takeoff from a manufacturing/maintenance perspective, the following parts should be the focus of improvements:
+   
+   -Unschedules Landings
+   -- Filter
+   -- Duct
+   -- Engine
+   -- Hydraulic Line
+   
+   -Aborted Takeoffs
+   -- Warning Light (Mostly associated with Aircraft Exterior Doors)
+   -- Warning Message (Mostly associated with Aircraft Exterior Doors)
+   -- Engine
+   -- Brake
 
-## Original Problem Set
-6. Aircraft Maintenance Reliability Analysis
+   Each of these parts are components of larger systems and thus each part could be a focused analysis on its own. Alternatively, there are lots of parts within an engine that could cause the failure. In this case there is a need for more descriptive data on the part within the engine that failed in order to see if there is a common cause. This level of detail is not categorized in the FAA SDR report. Some more information can be gleamed from the description but this entry is non-standard and thus harder to ensure completeness of data.  
 
-Maintenance analytics · Engineering reliability
+   As this analysis covered all aviation under FAA, a narrower approach could be to filter the reports by Airline Operators or Aircraft Manufacturers for more specific recommended actions for the associated operator or manufacturer. If internal data of an operator or manufacturer was available, trend analysis of number of issues to the relative overall successful flights may give more guidance of the most pressing issues affecting thier specific aircraft.
 
-Examine reported aircraft component malfunctions and defects across manufacturers, models, and systems.
-- Business questions: Which components generate the most difficulty reports? Which aircraft systems show increasing reports?
-- SQL: Multi-table joins, JASC component classification, frequency trends, window functions.
-- Power BI: Aircraft system reliability indicators, manufacturer comparisons, defect trends.
-- Data: FAA Service Difficulty Reports — Downloadable historical malfunction and defect records.
+   From the initial analysis, an additional area that could be further investigated is the spike in SDRs for JASC Code 2100 for Unscheduled Landing SDRs and JASC Code 2700 for Aborted Takeoff SDRs for 2022 and 2023. This is interesting as there was no uptick in SDR reporting for those two years (those were the years of the lowest number of overall SDR reports). 
