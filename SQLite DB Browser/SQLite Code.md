@@ -1,3 +1,4 @@
+```SQL
 --Created a combined table of SDRs from 2021 through 2025.
 CREATE TABLE SDR2021To2025 AS
 	SELECT OperatorControlNumber, DifficultyDate, OperatorDesignator, SubmitterTypeCode, ReceivingRegionCode, JASCCode,
@@ -80,3 +81,4 @@ FROM SDR2021To2025
 
 FROM SDR2021To2025 s
 LEFT JOIN AirOperatorsLookUp a on s.OperatorDesignator = a.DSGN_CODE;
+```
