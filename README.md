@@ -141,16 +141,16 @@ Of the two categories, the only common JASC Code is 7200. This is possibly due t
    In order to help reduce the number of unscheduled landings and aborted takeoff from a manufacturing/maintenance perspective, the following parts should be the focus of improvements:
    
    - Unschedules Landings
-   -- Filter
-   -- Duct
-   -- Engine
-   -- Hydraulic Line
+     - Filter
+     - Duct
+     - Engine
+     - Hydraulic Line
    
    - Aborted Takeoffs
-   -- Warning Light (Mostly associated with Aircraft Exterior Doors)
-   -- Warning Message (Mostly associated with Aircraft Exterior Doors)
-   -- Engine
-   -- Brake
+     - Warning Light (Mostly associated with Aircraft Exterior Doors)
+     - Warning Message (Mostly associated with Aircraft Exterior Doors)
+     - Engine
+     - Brake
 
    Each of these parts are components of larger systems and thus each part could be a focused analysis on its own. Alternatively, there are lots of parts within an engine that could cause the failure. In this case there is a need for more descriptive data on the part within the engine that failed in order to see if there is a common cause. This level of detail is not categorized in the FAA SDR report. Some more information can be gleamed from the description but this entry is non-standard and thus harder to ensure completeness of data.  
 
