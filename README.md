@@ -140,13 +140,13 @@ Of the two categories, the only common JASC Code is 7200. This is possibly due t
 ## Next Steps
    In order to help reduce the number of unscheduled landings and aborted takeoff from a manufacturing/maintenance perspective, the following parts should be the focus of improvements:
    
-   -Unschedules Landings
+   - Unschedules Landings
    -- Filter
    -- Duct
    -- Engine
    -- Hydraulic Line
    
-   -Aborted Takeoffs
+   - Aborted Takeoffs
    -- Warning Light (Mostly associated with Aircraft Exterior Doors)
    -- Warning Message (Mostly associated with Aircraft Exterior Doors)
    -- Engine
